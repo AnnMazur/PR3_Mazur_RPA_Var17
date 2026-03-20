@@ -1,0 +1,76 @@
+2026-03-20T16:18:45+0300 INFO: Запуск процесса из студии разработки. D:\Study\ПКС\Practice_3\PR3_Mazur_RPA_Struct_ Problem1_var17\process\Процесс 1.json
+2026-03-20T16:18:52+0300 INFO: Старт робота: D:\Study\ПКС\Practice_3\PR3_Mazur_RPA_Struct_ Problem1_var17\resource\b617e2ae-3cfb-4fef-95e5-302e65cef661\cog_667.py
+2026-03-20T16:18:52+0300 ERROR: D:\Study\ПКС\Practice_3\PR3_Mazur_RPA_Struct_ Problem1_var17\resource\b617e2ae-3cfb-4fef-95e5-302e65cef661\cog_667.py Ошибка: 'interviews'
+2026-03-20T16:19:00+0300 ERROR: Завершение выполнения процесса. D:\Study\ПКС\Practice_3\PR3_Mazur_RPA_Struct_ Problem1_var17\process\Процесс 1.json
+2026-03-20T16:19:33+0300 INFO: Запуск процесса из студии разработки. D:\Study\ПКС\Practice_3\PR3_Mazur_RPA_Struct_ Problem1_var17\process\Процесс 1.json
+2026-03-20T16:19:34+0300 INFO: Старт робота: D:\Study\ПКС\Practice_3\PR3_Mazur_RPA_Struct_ Problem1_var17\resource\e6bef717-2e4e-4e6e-8501-f7b0ca2c352a\cog_667.py
+2026-03-20T16:19:34+0300 ERROR: D:\Study\ПКС\Practice_3\PR3_Mazur_RPA_Struct_ Problem1_var17\resource\e6bef717-2e4e-4e6e-8501-f7b0ca2c352a\cog_667.py Ошибка: 'interviews'
+2026-03-20T16:19:37+0300 ERROR: Завершение выполнения процесса. D:\Study\ПКС\Practice_3\PR3_Mazur_RPA_Struct_ Problem1_var17\process\Процесс 1.json
+2026-03-20T16:19:46+0300 INFO: Запуск процесса из студии разработки. D:\Study\ПКС\Practice_3\PR3_Mazur_RPA_Struct_ Problem1_var17\process\Процесс 1.json
+2026-03-20T16:19:47+0300 INFO: Старт робота: D:\Study\ПКС\Practice_3\PR3_Mazur_RPA_Struct_ Problem1_var17\resource\6d4c8ba7-915d-464a-9e63-d24e23e5dc63\cog_667.py
+2026-03-20T16:19:47+0300 ERROR: D:\Study\ПКС\Practice_3\PR3_Mazur_RPA_Struct_ Problem1_var17\resource\6d4c8ba7-915d-464a-9e63-d24e23e5dc63\cog_667.py Ошибка: list indices must be integers or slices, not str
+2026-03-20T16:19:56+0300 ERROR: Завершение выполнения процесса. D:\Study\ПКС\Practice_3\PR3_Mazur_RPA_Struct_ Problem1_var17\process\Процесс 1.json
+2026-03-20T16:29:43+0300 INFO: Запуск процесса из студии разработки. D:\Study\ПКС\Practice_3\PR3_Mazur_RPA_Struct_ Problem1_var17\process\Процесс 1.json
+2026-03-20T16:29:44+0300 INFO: Старт робота: D:\Study\ПКС\Practice_3\PR3_Mazur_RPA_Struct_ Problem1_var17\resource\11bcb9a2-0c2f-4da1-84a7-e23b39a6e698\cog_667.py
+2026-03-20T16:29:44+0300 ERROR: D:\Study\ПКС\Practice_3\PR3_Mazur_RPA_Struct_ Problem1_var17\resource\11bcb9a2-0c2f-4da1-84a7-e23b39a6e698\cog_667.py Ошибка: list indices must be integers or slices, not str
+2026-03-20T16:29:51+0300 ERROR: Завершение выполнения процесса. D:\Study\ПКС\Practice_3\PR3_Mazur_RPA_Struct_ Problem1_var17\process\Процесс 1.json
+2026-03-20T16:37:04+0300 INFO: Запуск процесса из студии разработки. D:\Study\ПКС\Practice_3\PR3_Mazur_RPA_Struct_ Problem1_var17\process\Процесс 1.json
+2026-03-20T16:37:05+0300 INFO: Старт робота: D:\Study\ПКС\Practice_3\PR3_Mazur_RPA_Struct_ Problem1_var17\resource\9159c5f0-43a0-40dc-8a1c-a612480a3a7f\cog_667.py
+2026-03-20T16:37:05+0300 ERROR: D:\Study\ПКС\Practice_3\PR3_Mazur_RPA_Struct_ Problem1_var17\resource\9159c5f0-43a0-40dc-8a1c-a612480a3a7f\cog_667.py Ошибка: 'int' object is not subscriptable
+2026-03-20T16:37:11+0300 ERROR: Завершение выполнения процесса. D:\Study\ПКС\Practice_3\PR3_Mazur_RPA_Struct_ Problem1_var17\process\Процесс 1.json
+2026-03-20T16:37:59+0300 INFO: Запуск процесса из студии разработки. D:\Study\ПКС\Practice_3\PR3_Mazur_RPA_Struct_ Problem1_var17\process\Процесс 1.json
+2026-03-20T16:38:01+0300 INFO: Старт робота: D:\Study\ПКС\Practice_3\PR3_Mazur_RPA_Struct_ Problem1_var17\resource\021e252b-35bc-4fea-9979-af57e1877f2f\cog_667.py
+2026-03-20T16:38:01+0300 ERROR: D:\Study\ПКС\Practice_3\PR3_Mazur_RPA_Struct_ Problem1_var17\resource\021e252b-35bc-4fea-9979-af57e1877f2f\cog_667.py Ошибка: 'int' object is not subscriptable
+2026-03-20T16:38:05+0300 ERROR: Завершение выполнения процесса. D:\Study\ПКС\Practice_3\PR3_Mazur_RPA_Struct_ Problem1_var17\process\Процесс 1.json
+2026-03-20T16:39:53+0300 INFO: Запуск процесса из студии разработки. D:\Study\ПКС\Practice_3\PR3_Mazur_RPA_Struct_ Problem1_var17\process\Процесс 1.json
+2026-03-20T16:39:55+0300 INFO: Старт робота: D:\Study\ПКС\Practice_3\PR3_Mazur_RPA_Struct_ Problem1_var17\resource\365919e1-2b05-453a-87a3-babff629a1ea\cog_667.py
+2026-03-20T16:39:55+0300 ERROR: D:\Study\ПКС\Practice_3\PR3_Mazur_RPA_Struct_ Problem1_var17\resource\365919e1-2b05-453a-87a3-babff629a1ea\cog_667.py Ошибка: name 'i' is not defined
+2026-03-20T16:39:58+0300 ERROR: Завершение выполнения процесса. D:\Study\ПКС\Practice_3\PR3_Mazur_RPA_Struct_ Problem1_var17\process\Процесс 1.json
+2026-03-20T16:40:05+0300 INFO: Запуск процесса из студии разработки. D:\Study\ПКС\Practice_3\PR3_Mazur_RPA_Struct_ Problem1_var17\process\Процесс 1.json
+2026-03-20T16:40:06+0300 INFO: Старт робота: D:\Study\ПКС\Practice_3\PR3_Mazur_RPA_Struct_ Problem1_var17\resource\6eba2b83-161b-46e5-8fbb-59e38aea249b\cog_667.py
+2026-03-20T16:40:06+0300 ERROR: D:\Study\ПКС\Practice_3\PR3_Mazur_RPA_Struct_ Problem1_var17\resource\6eba2b83-161b-46e5-8fbb-59e38aea249b\cog_667.py Ошибка: '>' not supported between instances of 'dict' and 'str'
+2026-03-20T16:40:12+0300 ERROR: Завершение выполнения процесса. D:\Study\ПКС\Practice_3\PR3_Mazur_RPA_Struct_ Problem1_var17\process\Процесс 1.json
+2026-03-20T16:40:38+0300 INFO: Запуск процесса из студии разработки. D:\Study\ПКС\Practice_3\PR3_Mazur_RPA_Struct_ Problem1_var17\process\Процесс 1.json
+2026-03-20T16:40:40+0300 INFO: Старт робота: D:\Study\ПКС\Practice_3\PR3_Mazur_RPA_Struct_ Problem1_var17\resource\b9469ed0-9648-4a1d-96d1-af72f8419e0d\cog_667.py
+2026-03-20T16:40:40+0300 ERROR: D:\Study\ПКС\Practice_3\PR3_Mazur_RPA_Struct_ Problem1_var17\resource\b9469ed0-9648-4a1d-96d1-af72f8419e0d\cog_667.py Ошибка: '>' not supported between instances of 'int' and 'str'
+2026-03-20T16:40:44+0300 ERROR: Завершение выполнения процесса. D:\Study\ПКС\Practice_3\PR3_Mazur_RPA_Struct_ Problem1_var17\process\Процесс 1.json
+2026-03-20T16:41:29+0300 INFO: Запуск процесса из студии разработки. D:\Study\ПКС\Practice_3\PR3_Mazur_RPA_Struct_ Problem1_var17\process\Процесс 1.json
+2026-03-20T16:41:30+0300 INFO: Старт робота: D:\Study\ПКС\Practice_3\PR3_Mazur_RPA_Struct_ Problem1_var17\resource\e2d84dda-7ae9-40d0-a2e8-556b2b733dab\cog_667.py
+2026-03-20T16:41:30+0300 ERROR: D:\Study\ПКС\Practice_3\PR3_Mazur_RPA_Struct_ Problem1_var17\resource\e2d84dda-7ae9-40d0-a2e8-556b2b733dab\cog_667.py Ошибка: '>' not supported between instances of 'int' and 'str'
+2026-03-20T16:41:33+0300 ERROR: Завершение выполнения процесса. D:\Study\ПКС\Practice_3\PR3_Mazur_RPA_Struct_ Problem1_var17\process\Процесс 1.json
+2026-03-20T16:41:37+0300 INFO: Запуск процесса из студии разработки. D:\Study\ПКС\Practice_3\PR3_Mazur_RPA_Struct_ Problem1_var17\process\Процесс 1.json
+2026-03-20T16:41:39+0300 INFO: Старт робота: D:\Study\ПКС\Practice_3\PR3_Mazur_RPA_Struct_ Problem1_var17\resource\8fa943ac-0eb6-44d0-885e-7e816ede9184\cog_667.py
+2026-03-20T16:41:39+0300 ERROR: D:\Study\ПКС\Practice_3\PR3_Mazur_RPA_Struct_ Problem1_var17\resource\8fa943ac-0eb6-44d0-885e-7e816ede9184\cog_667.py Ошибка: list indices must be integers or slices, not str
+2026-03-20T16:41:52+0300 ERROR: Завершение выполнения процесса. D:\Study\ПКС\Practice_3\PR3_Mazur_RPA_Struct_ Problem1_var17\process\Процесс 1.json
+2026-03-20T16:43:51+0300 INFO: Запуск процесса из студии разработки. D:\Study\ПКС\Practice_3\PR3_Mazur_RPA_Struct_ Problem1_var17\process\Процесс 1.json
+2026-03-20T16:43:53+0300 INFO: Старт робота: D:\Study\ПКС\Practice_3\PR3_Mazur_RPA_Struct_ Problem1_var17\resource\6da06bb9-ce69-4061-9465-4518f2e5e1ab\cog_667.py
+2026-03-20T16:43:53+0300 ERROR: D:\Study\ПКС\Practice_3\PR3_Mazur_RPA_Struct_ Problem1_var17\resource\6da06bb9-ce69-4061-9465-4518f2e5e1ab\cog_667.py Ошибка: list indices must be integers or slices, not str
+2026-03-20T16:43:58+0300 ERROR: Завершение выполнения процесса. D:\Study\ПКС\Practice_3\PR3_Mazur_RPA_Struct_ Problem1_var17\process\Процесс 1.json
+2026-03-20T16:45:41+0300 INFO: Запуск процесса из студии разработки. D:\Study\ПКС\Practice_3\PR3_Mazur_RPA_Struct_ Problem1_var17\process\Процесс 1.json
+2026-03-20T16:45:42+0300 INFO: Старт робота: D:\Study\ПКС\Practice_3\PR3_Mazur_RPA_Struct_ Problem1_var17\resource\65dc1d4d-fd62-44b6-8b28-3c4602316a76\cog_667.py
+2026-03-20T16:45:42+0300 ERROR: D:\Study\ПКС\Practice_3\PR3_Mazur_RPA_Struct_ Problem1_var17\resource\65dc1d4d-fd62-44b6-8b28-3c4602316a76\cog_667.py Ошибка: list index out of range
+2026-03-20T16:45:46+0300 ERROR: Завершение выполнения процесса. D:\Study\ПКС\Practice_3\PR3_Mazur_RPA_Struct_ Problem1_var17\process\Процесс 1.json
+2026-03-20T16:45:56+0300 INFO: Запуск процесса из студии разработки. D:\Study\ПКС\Practice_3\PR3_Mazur_RPA_Struct_ Problem1_var17\process\Процесс 1.json
+2026-03-20T16:45:57+0300 INFO: Старт робота: D:\Study\ПКС\Practice_3\PR3_Mazur_RPA_Struct_ Problem1_var17\resource\151f98de-b7f0-4564-9b6b-a770315627bf\cog_667.py
+2026-03-20T16:45:57+0300 ERROR: D:\Study\ПКС\Practice_3\PR3_Mazur_RPA_Struct_ Problem1_var17\resource\151f98de-b7f0-4564-9b6b-a770315627bf\cog_667.py Ошибка: list index out of range
+2026-03-20T16:46:01+0300 ERROR: Завершение выполнения процесса. D:\Study\ПКС\Practice_3\PR3_Mazur_RPA_Struct_ Problem1_var17\process\Процесс 1.json
+2026-03-20T16:46:19+0300 INFO: Запуск процесса из студии разработки. D:\Study\ПКС\Practice_3\PR3_Mazur_RPA_Struct_ Problem1_var17\process\Процесс 1.json
+2026-03-20T16:46:20+0300 INFO: Старт робота: D:\Study\ПКС\Practice_3\PR3_Mazur_RPA_Struct_ Problem1_var17\resource\46f84dc2-ba2d-4b67-a6cc-dea6aec86b84\cog_667.py
+2026-03-20T16:46:20+0300 ERROR: D:\Study\ПКС\Practice_3\PR3_Mazur_RPA_Struct_ Problem1_var17\resource\46f84dc2-ba2d-4b67-a6cc-dea6aec86b84\cog_667.py Ошибка: 'int' object is not iterable
+2026-03-20T16:46:34+0300 ERROR: Завершение выполнения процесса. D:\Study\ПКС\Practice_3\PR3_Mazur_RPA_Struct_ Problem1_var17\process\Процесс 1.json
+2026-03-20T16:48:00+0300 INFO: Запуск процесса из студии разработки. D:\Study\ПКС\Practice_3\PR3_Mazur_RPA_Struct_ Problem1_var17\process\Процесс 1.json
+2026-03-20T16:48:01+0300 INFO: Старт робота: D:\Study\ПКС\Practice_3\PR3_Mazur_RPA_Struct_ Problem1_var17\resource\87a4c3d0-e288-4523-932f-d986aeee305d\cog_667.py
+2026-03-20T16:48:01+0300 ERROR: D:\Study\ПКС\Practice_3\PR3_Mazur_RPA_Struct_ Problem1_var17\resource\87a4c3d0-e288-4523-932f-d986aeee305d\cog_667.py Ошибка: 'int' object is not iterable
+2026-03-20T16:48:04+0300 ERROR: Завершение выполнения процесса. D:\Study\ПКС\Practice_3\PR3_Mazur_RPA_Struct_ Problem1_var17\process\Процесс 1.json
+2026-03-20T16:48:05+0300 INFO: Запуск процесса из студии разработки. D:\Study\ПКС\Practice_3\PR3_Mazur_RPA_Struct_ Problem1_var17\process\Процесс 1.json
+2026-03-20T16:48:06+0300 INFO: Старт робота: D:\Study\ПКС\Practice_3\PR3_Mazur_RPA_Struct_ Problem1_var17\resource\4f93f6b2-659c-4371-9e76-91fbdb6d0fac\cog_667.py
+2026-03-20T16:48:06+0300 ERROR: D:\Study\ПКС\Practice_3\PR3_Mazur_RPA_Struct_ Problem1_var17\resource\4f93f6b2-659c-4371-9e76-91fbdb6d0fac\cog_667.py Ошибка: name 'salary_offer' is not defined
+2026-03-20T16:48:11+0300 ERROR: Завершение выполнения процесса. D:\Study\ПКС\Practice_3\PR3_Mazur_RPA_Struct_ Problem1_var17\process\Процесс 1.json
+2026-03-20T16:49:03+0300 INFO: Запуск процесса из студии разработки. D:\Study\ПКС\Practice_3\PR3_Mazur_RPA_Struct_ Problem1_var17\process\Процесс 1.json
+2026-03-20T16:49:04+0300 INFO: Старт робота: D:\Study\ПКС\Practice_3\PR3_Mazur_RPA_Struct_ Problem1_var17\resource\38bc2047-2d53-4d81-94f3-7e627d9af7d0\cog_667.py
+2026-03-20T16:50:38+0300 INFO: Завершение работы робота: D:\Study\ПКС\Practice_3\PR3_Mazur_RPA_Struct_ Problem1_var17\resource\38bc2047-2d53-4d81-94f3-7e627d9af7d0\cog_667.py
+2026-03-20T16:50:39+0300 INFO: Завершение выполнения процесса. D:\Study\ПКС\Practice_3\PR3_Mazur_RPA_Struct_ Problem1_var17\process\Процесс 1.json
+2026-03-20T16:50:58+0300 INFO: Запуск процесса из студии разработки. D:\Study\ПКС\Practice_3\PR3_Mazur_RPA_Struct_ Problem1_var17\process\Процесс 1.json
+2026-03-20T16:50:59+0300 INFO: Старт робота: D:\Study\ПКС\Practice_3\PR3_Mazur_RPA_Struct_ Problem1_var17\resource\c7fa4e9c-7247-4c13-a477-11b1a8b875c9\cog_667.py
+2026-03-20T16:51:33+0300 INFO: Завершение работы робота: D:\Study\ПКС\Practice_3\PR3_Mazur_RPA_Struct_ Problem1_var17\resource\c7fa4e9c-7247-4c13-a477-11b1a8b875c9\cog_667.py
+2026-03-20T16:51:34+0300 INFO: Завершение выполнения процесса. D:\Study\ПКС\Practice_3\PR3_Mazur_RPA_Struct_ Problem1_var17\process\Процесс 1.json

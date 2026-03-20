@@ -1,0 +1,286 @@
+{
+  "vacancies": [
+    {
+      "title": "Senior Python Developer",
+      "company": "TechCorp",
+      "interviews": [
+        {
+          "candidate_name": "Иван Петров",
+          "stage": "HR",
+          "result": "passed",
+          "salary_offer": 250000
+        },
+        {
+          "candidate_name": "Иван Петров",
+          "stage": "Technical",
+          "result": "passed",
+          "salary_offer": 250000
+        },
+        {
+          "candidate_name": "Иван Петров",
+          "stage": "Final",
+          "result": "passed",
+          "salary_offer": 260000
+        },
+        {
+          "candidate_name": "Анна Смирнова",
+          "stage": "HR",
+          "result": "passed",
+          "salary_offer": 240000
+        },
+        {
+          "candidate_name": "Анна Смирнова",
+          "stage": "Technical",
+          "result": "rejected",
+          "salary_offer": 0
+        },
+        {
+          "candidate_name": "Сергей Иванов",
+          "stage": "HR",
+          "result": "passed",
+          "salary_offer": 230000
+        },
+        {
+          "candidate_name": "Сергей Иванов",
+          "stage": "Technical",
+          "result": "passed",
+          "salary_offer": 230000
+        },
+        {
+          "candidate_name": "Сергей Иванов",
+          "stage": "Final",
+          "result": "rejected",
+          "salary_offer": 0
+        },
+        {
+          "candidate_name": "Елена Козлова",
+          "stage": "HR",
+          "result": "rejected",
+          "salary_offer": 0
+        }
+      ]
+    },
+    {
+      "title": "Marketing Manager",
+      "company": "BrandNew",
+      "interviews": [
+        {
+          "candidate_name": "Ольга Новикова",
+          "stage": "HR",
+          "result": "passed",
+          "salary_offer": 180000
+        },
+        {
+          "candidate_name": "Ольга Новикова",
+          "stage": "Technical",
+          "result": "passed",
+          "salary_offer": 180000
+        },
+        {
+          "candidate_name": "Ольга Новикова",
+          "stage": "Final",
+          "result": "passed",
+          "salary_offer": 185000
+        },
+        {
+          "candidate_name": "Дмитрий Сидоров",
+          "stage": "HR",
+          "result": "passed",
+          "salary_offer": 175000
+        },
+        {
+          "candidate_name": "Дмитрий Сидоров",
+          "stage": "Technical",
+          "result": "rejected",
+          "salary_offer": 0
+        },
+        {
+          "candidate_name": "Татьяна Морозова",
+          "stage": "HR",
+          "result": "passed",
+          "salary_offer": 170000
+        },
+        {
+          "candidate_name": "Татьяна Морозова",
+          "stage": "Technical",
+          "result": "passed",
+          "salary_offer": 170000
+        },
+        {
+          "candidate_name": "Татьяна Морозова",
+          "stage": "Final",
+          "result": "rejected",
+          "salary_offer": 0
+        },
+        {
+          "candidate_name": "Алексей Волков",
+          "stage": "HR",
+          "result": "rejected",
+          "salary_offer": 0
+        }
+      ]
+    },
+    {
+      "title": "Sales Representative",
+      "company": "SalesForce",
+      "interviews": [
+        {
+          "candidate_name": "Максим Соколов",
+          "stage": "HR",
+          "result": "passed",
+          "salary_offer": 120000
+        },
+        {
+          "candidate_name": "Максим Соколов",
+          "stage": "Technical",
+          "result": "passed",
+          "salary_offer": 120000
+        },
+        {
+          "candidate_name": "Максим Соколов",
+          "stage": "Final",
+          "result": "passed",
+          "salary_offer": 130000
+        },
+        {
+          "candidate_name": "Ирина Васильева",
+          "stage": "HR",
+          "result": "passed",
+          "salary_offer": 115000
+        },
+        {
+          "candidate_name": "Ирина Васильева",
+          "stage": "Technical",
+          "result": "rejected",
+          "salary_offer": 0
+        },
+        {
+          "candidate_name": "Павел Павлов",
+          "stage": "HR",
+          "result": "rejected",
+          "salary_offer": 0
+        },
+        {
+          "candidate_name": "Мария Романова",
+          "stage": "HR",
+          "result": "passed",
+          "salary_offer": 110000
+        },
+        {
+          "candidate_name": "Мария Романова",
+          "stage": "Technical",
+          "result": "passed",
+          "salary_offer": 110000
+        },
+        {
+          "candidate_name": "Мария Романова",
+          "stage": "Final",
+          "result": "rejected",
+          "salary_offer": 0
+        },
+        {
+          "candidate_name": "Константин Белов",
+          "stage": "HR",
+          "result": "rejected",
+          "salary_offer": 0
+        }
+      ]
+    },
+    {
+      "title": "UI/UX Designer",
+      "company": "DesignStudio",
+      "interviews": [
+        {
+          "candidate_name": "Алина Громова",
+          "stage": "HR",
+          "result": "passed",
+          "salary_offer": 150000
+        },
+        {
+          "candidate_name": "Алина Громова",
+          "stage": "Technical",
+          "result": "rejected",
+          "salary_offer": 0
+        },
+        {
+          "candidate_name": "Виктор Лебедев",
+          "stage": "HR",
+          "result": "passed",
+          "salary_offer": 140000
+        },
+        {
+          "candidate_name": "Виктор Лебедев",
+          "stage": "Technical",
+          "result": "rejected",
+          "salary_offer": 0
+        },
+        {
+          "candidate_name": "Наталья Соловьева",
+          "stage": "HR",
+          "result": "passed",
+          "salary_offer": 145000
+        },
+        {
+          "candidate_name": "Наталья Соловьева",
+          "stage": "Technical",
+          "result": "passed",
+          "salary_offer": 145000
+        },
+        {
+          "candidate_name": "Наталья Соловьева",
+          "stage": "Final",
+          "result": "rejected",
+          "salary_offer": 0
+        },
+        {
+          "candidate_name": "Роман Зайцев",
+          "stage": "HR",
+          "result": "rejected",
+          "salary_offer": 0
+        }
+      ]
+    },
+    {
+      "title": "System Administrator",
+      "company": "IT-Infra",
+      "interviews": [
+        {
+          "candidate_name": "Григорий Медведев",
+          "stage": "HR",
+          "result": "passed",
+          "salary_offer": 130000
+        },
+        {
+          "candidate_name": "Григорий Медведев",
+          "stage": "Technical",
+          "result": "rejected",
+          "salary_offer": 0
+        },
+        {
+          "candidate_name": "Юлия Федорова",
+          "stage": "HR",
+          "result": "rejected",
+          "salary_offer": 0
+        },
+        {
+          "candidate_name": "Артем Николаев",
+          "stage": "HR",
+          "result": "passed",
+          "salary_offer": 125000
+        },
+        {
+          "candidate_name": "Артем Николаев",
+          "stage": "Technical",
+          "result": "rejected",
+          "salary_offer": 0
+        },
+        {
+          "candidate_name": "Екатерина Орлова",
+          "stage": "HR",
+          "result": "rejected",
+          "salary_offer": 0
+        }
+      ]
+    }
+  ]
+}
